@@ -15,7 +15,7 @@ function Divide(){
     let result = num1 / num2
     sumEl.textContent ="division: " + result
 }
-function Multiply(){
+function Multiplcation(){
     let result =  num1 * num2
     sumEl.textContent ="Multiplicaiton: " + result
 }
