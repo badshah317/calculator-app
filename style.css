@@ -1,0 +1,34 @@
+body{
+    margin-top: 50px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+}
+#num1-el{
+    border-bottom: 2px solid black;
+}
+#num2-el{
+    border-bottom: 2px solid black;
+
+}
+#bt{
+    margin-left: 5px;
+    width: 90px;
+    margin-top: 50px;
+    margin-bottom: 90px;
+    padding: 8px 10px 8px 10px;
+    border: 1px solid black;
+}
+#btt{
+    padding: 8px 10px 8px 10px;
+    width: 90px;
+    border: 1px solid black;
+    margin-bottom: 60px;
+
+}
+#sum-el{
+    border-bottom: 3px solid black;
+     
+}
+ 
